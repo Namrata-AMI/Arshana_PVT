@@ -7,48 +7,47 @@
          01 — CONTACT HERO
     ========================================== -->
 
+    <section class="contact-hero contact-hero-full">
 
-<section class="contact-hero contact-hero-full">
+        <video class="contact-full-video"
+               autoplay muted loop playsinline preload="auto"
+               poster="/assets/contact.png">
+            <source src="/assets/contact.mp4" type="video/mp4">
+        </video>
 
-    <video class="contact-full-video"
-           autoplay muted loop playsinline preload="auto"
-           poster="/assets/contact.png">
-        <source src="/assets/contact.mp4" type="video/mp4">
-    </video>
+        <div class="contact-full-overlay"></div>
 
-    <div class="contact-full-overlay"></div>
+        <div class="contact-hero-main">
+            <div class="contact-hero-copy">
 
+                <h1 class="contact-title">
+                    Let's build
+                    <span>what's next<span class="contact-orange">.</span></span>
+                </h1>
 
-    <div class="contact-hero-main">
-        <div class="contact-hero-copy">
-            <h1 class="contact-title">
-                Let's build
-                <span>what's next<span class="contact-orange">.</span></span>
-            </h1>
+                <p class="contact-description">
+                    Every great project begins with a conversation.
+                    Tell us what you're planning, and let's explore
+                    what's possible together.
+                </p>
 
-            <p class="contact-description">
-                Every great project begins with a conversation.
-                Tell us what you're planning, and let's explore
-                what's possible together.
-            </p>
+                <a href="#contact-form-section" class="contact-scroll-link">
+                    <span>START YOUR ENQUIRY</span>
+                    <span class="contact-scroll-arrow">↓</span>
+                </a>
 
-            <a href="#contact-form-section" class="contact-scroll-link">
-                <span>START YOUR ENQUIRY</span>
-                <span class="contact-scroll-arrow">↓</span>
-            </a>
+            </div>
         </div>
-    </div>
 
-    <div class="contact-hero-bottom">
-        <span>ENGINEERING</span>
-        <span class="contact-bottom-line"></span>
-        <span>INFRASTRUCTURE</span>
-        <span class="contact-bottom-line"></span>
-        <span>EXECUTION</span>
-    </div>
+        <div class="contact-hero-bottom">
+            <span>ENGINEERING</span>
+            <span class="contact-bottom-line"></span>
+            <span>INFRASTRUCTURE</span>
+            <span class="contact-bottom-line"></span>
+            <span>EXECUTION</span>
+        </div>
 
-</section>
-
+    </section>
 
 
     <!-- =========================================
@@ -69,6 +68,8 @@
                 an idea worth discussing, we'd like to hear from you.
             </p>
 
+            <!-- EMAIL AND PHONE -->
+
             <div class="contact-direct-details">
 
                 <a href="mailto:info@arshanapvtltd.com">
@@ -85,18 +86,52 @@
 
             </div>
 
+            <!-- SOCIAL MEDIA ICONS -->
+
+            <div class="contact-enquiry-socials">
+
+                <span class="contact-social-label">FOLLOW OUR WORK</span>
+
+                <div class="contact-social-links">
+
+                    <a href="https://www.instagram.com/arshana_project/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span class="social-hover-arrow">↗</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/profile.php?id=61596759401059"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <span class="social-hover-arrow">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
         </div>
 
+
+        <!-- ENQUIRY FORM -->
 
         <div class="contact-form-panel">
 
             <div class="contact-form-heading">
+
                 <div>
                     <span class="contact-form-index">ENQUIRY FORM / 01</span>
                     <h3>Let's get to work.</h3>
                 </div>
 
                 <span class="contact-form-star">✳</span>
+
             </div>
 
 
@@ -106,75 +141,55 @@
 
                     <div class="contact-field">
                         <label for="fullName">01 — FULL NAME *</label>
-                        <input
-                            type="text"
-                            id="fullName"
-                            name="fullName"
-                            placeholder="Your name"
-                            required
-                        >
+                        <input type="text" id="fullName" name="fullName"
+                               placeholder="Your name" required>
                     </div>
 
                     <div class="contact-field">
                         <label for="email">02 — EMAIL ADDRESS *</label>
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="you@company.com"
-                            required
-                        >
+                        <input type="email" id="email" name="email"
+                               placeholder="you@company.com" required>
                     </div>
 
                     <div class="contact-field">
                         <label for="companyName">03 — COMPANY</label>
-                        <input
-                            type="text"
-                            id="companyName"
-                            name="companyName"
-                            placeholder="Your company name"
-                        >
+                        <input type="text" id="companyName" name="companyName"
+                               placeholder="Your company name">
                     </div>
 
                     <div class="contact-field">
                         <label for="phone">04 — PHONE NUMBER *</label>
-                        <input
-                            type="tel"
-                            id="phone"
-                            name="phone"
-                            placeholder="+91"
-                            required
-                        >
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="+91" required>
                     </div>
 
                     <div class="contact-field contact-field-full">
+
                         <label for="projectType">05 — WHAT DO YOU NEED? *</label>
 
                         <select id="projectType" name="projectType" required>
-                            <option value="" disabled selected>
-                                Select a service
-                            </option>
+                            <option value="" disabled selected>Select a service</option>
                             <option value="Pipeline Construction">Pipeline Construction</option>
                             <option value="Welding Services">Welding Services</option>
                             <option value="Hydrotesting">Hydrotesting</option>
                             <option value="Infrastructure Projects">Infrastructure Projects</option>
                             <option value="Other">Other</option>
                         </select>
+
                     </div>
 
                     <div class="contact-field contact-field-full">
+
                         <label for="message">06 — TELL US ABOUT YOUR PROJECT *</label>
 
-                        <textarea
-                            id="message"
-                            name="message"
-                            rows="4"
-                            placeholder="A little about your project, requirements and goals..."
-                            required
-                        ></textarea>
+                        <textarea id="message" name="message" rows="4"
+                                  placeholder="A little about your project, requirements and goals..."
+                                  required></textarea>
+
                     </div>
 
                     <div class="contact-field">
+
                         <label for="budget">07 — PROJECT SCALE</label>
 
                         <select id="budget" name="budget">
@@ -184,9 +199,11 @@
                             <option value="Large">Large scale</option>
                             <option value="Not decided">Not decided</option>
                         </select>
+
                     </div>
 
                     <div class="contact-field">
+
                         <label for="timeline">08 — PROJECT TIMELINE</label>
 
                         <select id="timeline" name="timeline">
@@ -196,6 +213,7 @@
                             <option value="Within 3 months">Within 3 months</option>
                             <option value="Planning stage">Planning stage</option>
                         </select>
+
                     </div>
 
                 </div>
@@ -231,7 +249,6 @@
         <div class="contact-location-header">
 
             <div>
-
                 <h2>
                     Let's meet<br>
                     <span>where it matters.</span>
@@ -250,6 +267,7 @@
         <div class="contact-location-grid">
 
             <div class="contact-map">
+
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3593.730655246906!2d82.6811283743969!3d25.746419309237936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39903b003cd20e35%3A0xe44c71636de00c8f!2sArchana!5e0!3m2!1sen!2sin!4v1794443623252!5m2!1sen!2sin"
                     width="100%"
@@ -259,6 +277,7 @@
                     loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade">
                 </iframe>
+
             </div>
 
 
@@ -284,10 +303,10 @@
                     <span class="contact-location-label">PREFER MESSAGING?</span>
                     <h3>Let's talk.</h3>
                     <p>Connect with us on WhatsApp.</p>
-                    <a
-                        href="https://wa.me/919876543210"
-                        target="_blank"
-                        rel="noopener noreferrer">
+
+                    <a href="https://wa.me/919876543210"
+                       target="_blank"
+                       rel="noopener noreferrer">
                         CHAT WITH US ↗
                     </a>
                 </div>
@@ -319,9 +338,24 @@
             <span>↗</span>
         </a>
 
-        <div class="contact-final-bottom">
-            <span>ARSHANA PVT. LTD.</span>
-            <span>ENGINEERING · INFRASTRUCTURE · EXECUTION</span>
+        <!-- SOCIAL MEDIA ICONS -->
+
+        <div class="contact-final-socials">
+
+            <a href="https://www.instagram.com/arshana_project/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Visit Arshana on Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61596759401059"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Visit Arshana on Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
         </div>
 
     </section>

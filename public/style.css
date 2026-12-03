@@ -5821,3 +5821,378 @@ img {
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.20) !important;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   ARSHANA — HOMEPAGE FAQ SECTION
+========================================= */
+
+.arshana-faq-section {
+    position: relative;
+    padding: 110px 0;
+    background: #f5f5f2;
+    color: #102743;
+}
+
+.arshana-faq-container {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 90px;
+    align-items: start;
+}
+
+/* HEADING */
+
+.arshana-faq-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.arshana-faq-eyebrow span {
+    width: 25px;
+    height: 2px;
+    background: #e8753b;
+}
+
+.arshana-faq-heading h2 {
+    margin: 25px 0 20px;
+    font-size: clamp(34px, 4vw, 52px);
+    line-height: 1.12;
+    font-weight: 600;
+    letter-spacing: -0.04em;
+}
+
+.arshana-faq-heading h2 span {
+    color: #e8753b;
+}
+
+.arshana-faq-heading > p {
+    max-width: 390px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #68717b;
+}
+
+.arshana-faq-contact {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 35px;
+    color: #68717b;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.arshana-faq-contact span {
+    color: #102743;
+    font-size: 13px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.arshana-faq-contact:hover span {
+    color: #e8753b;
+}
+
+/* FAQ ITEMS */
+
+.arshana-faq-list {
+    border-top: 1px solid rgba(16, 39, 67, 0.18);
+}
+
+.arshana-faq-item {
+    border-bottom: 1px solid rgba(16, 39, 67, 0.18);
+}
+
+.arshana-faq-item summary {
+    display: grid;
+    grid-template-columns: 35px 1fr 25px;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 0;
+    cursor: pointer;
+    list-style: none;
+}
+
+.arshana-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.arshana-faq-number {
+    color: #e8753b;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.arshana-faq-question {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* PLUS / MINUS ICON */
+
+.arshana-faq-icon {
+    position: relative;
+    width: 22px;
+    height: 22px;
+    border: 1px solid rgba(16, 39, 67, 0.25);
+    border-radius: 50%;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.arshana-faq-icon::before,
+.arshana-faq-icon::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 9px;
+    height: 1px;
+    background: #102743;
+    transform: translate(-50%, -50%);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.arshana-faq-icon::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.arshana-faq-item[open] .arshana-faq-icon {
+    background: #e8753b;
+    border-color: #e8753b;
+}
+
+.arshana-faq-item[open] .arshana-faq-icon::before,
+.arshana-faq-item[open] .arshana-faq-icon::after {
+    background: #fff;
+}
+
+.arshana-faq-item[open] .arshana-faq-icon::after {
+    transform: translate(-50%, -50%) rotate(0deg);
+}
+
+/* ANSWER */
+
+.arshana-faq-answer {
+    padding: 0 40px 25px 50px;
+    animation: faqReveal 0.3s ease;
+}
+
+.arshana-faq-answer p {
+    margin: 0;
+    max-width: 550px;
+    color: #68717b;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+@keyframes faqReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .arshana-faq-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .arshana-faq-heading > p {
+        max-width: 550px;
+    }
+
+    .arshana-faq-contact {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .arshana-faq-section {
+        padding: 75px 0;
+    }
+
+    .arshana-faq-container {
+        width: 90%;
+        gap: 35px;
+    }
+
+    .arshana-faq-item summary {
+        grid-template-columns: 25px 1fr 22px;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .arshana-faq-question {
+        font-size: 13px;
+    }
+
+    .arshana-faq-answer {
+        padding: 0 28px 22px 35px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .arshana-faq-answer {
+        animation: none;
+    }
+}
+
+
+
+
+/*********Marque *********/
+
+
+/* ==========================================
+   ARSHANA — FUNKY MOVING MARQUEE
+========================================== */
+
+.arshana-marquee {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 15px 0;
+    background: #102743;
+    color: #fff;
+    border-top: 1px solid rgba(232,117,59,0.25);
+    border-bottom: 1px solid rgba(232,117,59,0.25);
+}
+
+.marquee-track-wrapper {
+    width: 100%;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(
+        90deg, transparent, #000 8%, #000 92%, transparent
+    );
+    mask-image: linear-gradient(
+        90deg, transparent, #000 8%, #000 92%, transparent
+    );
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: funkyMarquee 28s linear infinite;
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 30px;
+    padding-right: 30px;
+    white-space: nowrap;
+}
+
+.marquee-content > span:not(.marquee-star) {
+    font-size: clamp(13px, 1.2vw, 16px);
+    font-weight: 650;
+    letter-spacing: 0.09em;
+    color: rgba(255,255,255,0.55);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Funky animated separators */
+
+.marquee-star {
+    display: inline-block;
+    color: #e8753b;
+    font-size: 17px;
+    animation: starDance 2.4s ease-in-out infinite;
+}
+
+.marquee-content span:nth-child(4n) {
+    animation-delay: 0.4s;
+}
+
+.marquee-content span:nth-child(6n) {
+    animation-delay: 0.8s;
+}
+
+/* Text comes alive on hover */
+
+.arshana-marquee:hover .marquee-content > span:not(.marquee-star) {
+    color: rgba(255,255,255,0.95);
+    transform: translateY(-2px);
+}
+
+.arshana-marquee:hover .marquee-track {
+    animation-duration: 18s;
+}
+
+/* Animations */
+
+@keyframes funkyMarquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes starDance {
+    0%, 100% {
+        transform: rotate(0deg) scale(1);
+    }
+    50% {
+        transform: rotate(90deg) scale(1.3);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .arshana-marquee {
+        padding: 13px 0;
+    }
+
+    .marquee-content {
+        gap: 20px;
+        padding-right: 20px;
+    }
+
+    .marquee-content > span:not(.marquee-star) {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track,
+    .marquee-star {
+        animation: none;
+    }
+}
