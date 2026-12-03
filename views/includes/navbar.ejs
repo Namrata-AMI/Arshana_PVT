@@ -1,0 +1,71 @@
+<nav class="navbar navbar-expand-lg arshana-navbar navbar-transparent sticky-top">
+    <div class="container arshana-nav-container">
+
+        
+        <a href="/" class="navbar-brand arshana-brand" aria-label="Arshana Home">
+            <img
+                src="/assets/logo2.png"
+                alt="Arshana Project Private Limited"
+                class="arshana-logo"
+            >
+        </a>
+
+
+        <button
+            class="navbar-toggler arshana-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#arshanaNavbar"
+            aria-controls="arshanaNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="arshanaNavbar">
+            
+            <ul class="navbar-nav arshana-nav-links">
+
+                <li class="nav-item">
+                    <a class="nav-link <%= currentPath === '/' ? 'active' : '' %>" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link <%= currentPath.startsWith('/about') ? 'active' : '' %>" href="/about">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link <%= currentPath.startsWith('/services') ? 'active' : '' %>" href="/services">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link <%= currentPath.startsWith('/projects') ? 'active' : '' %>" href="/projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link <%= currentPath.startsWith('/gallery') ? 'active' : '' %>" href="/gallery">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link <%= currentPath.startsWith('/blogs') ? 'active' : '' %>" href="/blogs">Blogs</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link <%= currentPath.startsWith('/contact') ? 'active' : '' %>" href="/contact">Contact</a>
+                </li>
+
+            </ul>
+
+
+            <a href="/contact" class="arshana-nav-btn">
+                <span class="nav-btn-label">Let's discuss a project</span>
+                <span class="nav-btn-icon" aria-hidden="true">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </span>
+            </a>
+        </div>
+    </div>
+</nav>

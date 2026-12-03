@@ -1,0 +1,165 @@
+
+<% layout("/layouts/boilerplate.ejs") %>
+
+<main class="ar-terms">
+
+    <section class="terms-hero">
+        <div class="terms-container">
+
+            <span class="terms-eyebrow">LEGAL INFORMATION</span>
+
+            <h1 class="terms-title">
+                Terms & <span>Conditions.</span>
+            </h1>
+
+            <p class="terms-intro">
+                Please take a moment to review the terms that govern
+                your use of the Arshana Pvt. Ltd. website.
+            </p>
+
+            <span class="terms-updated">
+                LAST UPDATED — NOVEMBER 2026
+            </span>
+
+        </div>
+    </section>
+
+
+    <section class="terms-content">
+        <div class="terms-container">
+
+            <div class="terms-section">
+                <span class="terms-number">01</span>
+                <div>
+                    <h2>Introduction</h2>
+                    <p>
+                        Welcome to Arshana Pvt. Ltd. By accessing and
+                        using this website, you acknowledge that you
+                        have read and agree to these Terms & Conditions.
+                    </p>
+                </div>
+            </div>
+
+            <div class="terms-section">
+                <span class="terms-number">02</span>
+                <div>
+                    <h2>Website Information</h2>
+                    <p>
+                        The information provided on this website is
+                        intended for general informational purposes.
+                        We make reasonable efforts to ensure that all
+                        information is accurate and up to date.
+                    </p>
+                </div>
+            </div>
+
+            <div class="terms-section">
+                <span class="terms-number">03</span>
+                <div>
+                    <h2>Use of Website</h2>
+                    <p>
+                        You agree to use this website only for lawful
+                        purposes. You must not misuse the website,
+                        interfere with its functionality, or attempt
+                        to access restricted areas without permission.
+                    </p>
+                </div>
+            </div>
+
+            <div class="terms-section">
+                <span class="terms-number">04</span>
+                <div>
+                    <h2>Intellectual Property</h2>
+                    <p>
+                        Website content, text, images, logos and other
+                        materials belong to Arshana Pvt. Ltd. or their
+                        respective owners. Reproduction or distribution
+                        without prior permission is not permitted.
+                    </p>
+                </div>
+            </div>
+
+            <div class="terms-section">
+                <span class="terms-number">05</span>
+                <div>
+                    <h2>External Links</h2>
+                    <p>
+                        This website may contain links to external
+                        websites for additional information.
+                        Arshana Pvt. Ltd. is not responsible for
+                        the content or privacy practices of these sites.
+                    </p>
+                </div>
+            </div>
+
+            <div class="terms-section">
+                <span class="terms-number">06</span>
+                <div>
+                    <h2>Limitation of Liability</h2>
+                    <p>
+                        To the extent permitted by applicable law,
+                        Arshana Pvt. Ltd. shall not be liable for
+                        losses arising from the use of this website
+                        or reliance on the information provided here.
+                    </p>
+                </div>
+            </div>
+
+            <div class="terms-section">
+                <span class="terms-number">07</span>
+                <div>
+                    <h2>Changes to These Terms</h2>
+                    <p>
+                        We may update these Terms & Conditions from
+                        time to time. Any changes will be published
+                        on this page.
+                    </p>
+                </div>
+            </div>
+
+            <div class="terms-section">
+                <span class="terms-number">08</span>
+                <div>
+                    <h2>Contact Us</h2>
+                    <p>
+                        If you have questions regarding these
+                        Terms & Conditions, please contact our team.
+                    </p>
+
+                    <div class="terms-contact">
+                        <a href="mailto:info@arshanapvtltd.com">
+                            info@arshanapvtltd.com ↗
+                        </a>
+
+                        <a href="tel:+919876543210">
+                            +91 98765 43210 ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const elements = document.querySelectorAll(
+            ".terms-hero .terms-container > *, .terms-section"
+        );
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("terms-visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12
+        });
+
+        elements.forEach((element) => observer.observe(element));
+    });
+</script>
